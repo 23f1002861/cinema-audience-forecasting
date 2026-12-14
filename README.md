@@ -29,9 +29,4 @@ Baseline: 0.34
 - Baseline statistics should be computed on training data only
 - Larger hyperparameter search with time-series CV
 
-## Data
-Not included. Download from the competition page: <link>
 
-## How to run
-pip install -r requirements.txt
-Open notebooks/cinema_forecasting.ipynb
